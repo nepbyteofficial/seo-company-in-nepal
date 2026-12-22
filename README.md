@@ -1,10 +1,16 @@
-![SEO company in Nepal: search bar, search results and a rising organic traffic chart](cover.webp)
+![SEO company in Nepal guide cover: search results and rising traffic chart with the NepByte logo](cover.webp)
 
-# SEO Company In Nepal: A Complete Guide To Growing Your Business On Google
+# SEO Company In Nepal: Grow On Google
 
 A practical, people-first guide from [NepByte](https://nepbyte.com/) on choosing the right partner for **"SEO Company In Nepal"**, with clear headings, an FAQ section and structured data.
 
 **Read the full article:** https://nepbyte.com/blog/seo-company-in-nepal
+
+---
+
+## 🖼 Infographic
+
+![The five groups of signals Google uses to rank pages](infographic.webp)
 
 ---
 
@@ -137,9 +143,9 @@ Looking For An SEO Company In Nepal? Learn About Technical SEO, On-Page SEO, Loc
 
 # 📚 More Guides From NepByte
 
-- [IT Company In Nepal: How To Choose The Right Technology Partner For Your Business](https://nepbyte.com/blog/it-company-in-nepal)
-- [Web Development Company In Nepal: Complete Guide To Building A Professional Business Website](https://nepbyte.com/blog/web-development-company-in-nepal)
-- [Digital Marketing Agency In Nepal: Complete Guide To Growing Your Business Online](https://nepbyte.com/blog/digital-marketing-agency-in-nepal)
+- [IT Company In Nepal: Choosing The Right Partner](https://nepbyte.com/blog/it-company-in-nepal)
+- [Web Development Company In Nepal: Business Website Guide](https://nepbyte.com/blog/web-development-company-in-nepal)
+- [Digital Marketing Agency In Nepal: Growth Guide](https://nepbyte.com/blog/digital-marketing-agency-in-nepal)
 
 ---
 
